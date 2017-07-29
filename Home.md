@@ -43,10 +43,14 @@
 
 <p>系统通过一个List&lt;PretendListener&gt;来读取配置信息。</p>
 <p>值得注意的是</p>
-1.	因为该服务是公共的（若放入PolicyManager中），需要保证线程安全。
-2.	暂时没有实现伪装服务器的关闭机制。
-3.	目前添加PretendListener的方式为在MainService中用pretendListenerList.add(…)；
+<ol>
+<li>因为该服务是公共的（若放入PolicyManager中），需要保证线程安全。</li>
+<li>暂时没有实现伪装服务器的关闭机制。</li>
+<li>目前添加PretendListener的方式为在MainService中用pretendListenerList.add(…)；</li>
+</ol>
 
 <h2>其他</h2>
-1.	为了简化伪装服务器的安装配置，该系统使用了<a href="https://github.com/CodeStory/fluent-http">fluent-http</a>作为服务器的配置库。
-2.	目前没有GUI，请用IDE的run/debug的方式来运行，或者请大佬添加GUI。
+<ol>
+<li>为了简化伪装服务器的安装配置，该系统使用了<a href="https://github.com/CodeStory/fluent-http">fluent-http</a>作为服务器的配置库。</li>
+<li>目前没有GUI，请用IDE的run/debug的方式来运行，或者请大佬添加GUI。</li>
+</ol>
